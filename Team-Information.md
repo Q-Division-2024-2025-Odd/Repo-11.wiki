@@ -1,0 +1,6 @@
+Team No = 11
+Guide: Abhishek Kamadollishettar
+|SL NO.|NAME|ROLL NO|USN|E-MAIL|MOBILE|
+|--|--|--|--|--|--|
+|1|AKSHATA|1749|01FE24BEE050|01FE24BEE050@KLETECH.AC.IN|7975168748|
+|2|
