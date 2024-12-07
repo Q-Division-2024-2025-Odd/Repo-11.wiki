@@ -2,7 +2,7 @@
                                                
                                                          BILL OF MATERIALS
 
-|SL NO|ITEAM NAME|QUALITY|IMAGE|QUANTITY|UNIT|AMOUNT|
+|SL NO|ITEAM NAME|QUALITY|SPECIFICATION|QUANTITY|UNIT|AMOUNT|
 |--|--|--|--|--|--|--|
 |1|
 |2|
