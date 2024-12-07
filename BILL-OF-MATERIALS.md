@@ -2,8 +2,8 @@
                                                
                                                          BILL OF MATERIALS
 
-|SL NO|ITEAM NAME|QUANTITY|UNIT|AMOUNT|
-|--|--|--|--|--|
+|SL NO|ITEAM NAME|QUALITY|IMAGE|QUANTITY|UNIT|AMOUNT|
+|--|--|--|--|--|--|--|
 |1|
 |2|
 |3|
